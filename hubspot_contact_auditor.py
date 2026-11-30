@@ -186,8 +186,7 @@ def write_report_to_sheet(sheet, rows, summary):
         "Job Title", "Phone", "Score (/100)", "Missing Fields",
         "Potential Duplicate", "HubSpot URL", "Audited At"
     ])
-    for row in rows:
-        sheet.append_row(row)
+    sheet.append_rows(rows)
 
     sheet.append_row([])
     sheet.append_row(["── SUMMARY ──"])
